@@ -122,7 +122,3 @@ This project demonstrates practical use of:
 - JSON file handling
 - Unit testing with Pytest
 
-## Author
-
-**Your Name**
-
