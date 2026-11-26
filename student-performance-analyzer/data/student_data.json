@@ -1,0 +1,17 @@
+{
+    "name": "Liam",
+    "subjects": {
+        "Math": [
+            {
+                "exam_name": "Midterm",
+                "score": 85,
+                "max_score": 100
+            },
+            {
+                "exam_name": "first",
+                "score": 100.0,
+                "max_score": 100.0
+            }
+        ]
+    }
+}
